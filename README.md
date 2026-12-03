@@ -1,4 +1,4 @@
-# Site Webapp V2 - Sou Junior
+# Site Webapp V2 - Sou Juniorr
 
 Uma aplicação React moderna construída com TypeScript, focada em acessibilidade e experiência do usuário inclusiva.
 
